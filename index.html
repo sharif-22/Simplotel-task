@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simplotel - HTML/CSS Task</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Order</a></li>
+          <li><a href="#">Food</a></li>
+          <li><a href="#">Restaurant</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+        <button class="menu-toggle">
+          <img class="menu-btn" src="./assets/menu-bar.png" alt="menu-btn" />
+        </button>
+      </nav>
+      <div class="hero">
+        <div class="hero-content">
+          <h1>LOREM IPSUM</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id
+            est vitae dolor rhoncus tristique. Maecenas metus quam, rhoncus
+            euismod lorem in, sollicitudin viverra eros. Donec dictum luctus
+            quam ut tristique. Curabitur nec faucibus purus. Quisque congue sem
+            nec justo mollis, in tincidunt erat pretium. Sed pulvinar, massa ac
+            porta viverra
+          </p>
+          <button class="hero-cta">Click Me</button>
+        </div>
+        <div class="hero-image"></div>
+      </div>
+
+      <div class="contact">
+        <div class="contact-content">
+          <div class="contact-gallery">
+            <img
+              class="contact-gallery-img-1"
+              src="./assets/pexels-rachel-claire-6752433.jpg"
+              alt=""
+            />
+
+            <img
+              class="contact-gallery-img-2"
+              src="./assets/pexels-eva-bronzini-6141651.jpg"
+              alt=""
+            />
+
+            <img
+              class="contact-gallery-img-3"
+              src="./assets/pexels-mister-mister-3434523.jpg"
+              alt=""
+            />
+          </div>
+          <div class="contact-info">
+            <div class="contact-info-content">
+              <p>LOREM IPSUM</p>
+              <h2>
+                LOREM IPSUM <br />
+                SET ADEMIR
+              </h2>
+              <button>
+                Click <img src="./assets/icons8-arrow-30.png" alt="" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Script for mobile nav -->
+    <script>
+      const toggleBtn = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      // Toggle open/close when clicking hamburger
+      toggleBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Close menu on clicking a link (for mobile UX)
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
