@@ -325,3 +325,14 @@ button {
     line-height: 40px;
   }
 }
+
+/* Footer */
+.footer {
+  text-align: center;
+  background-color: #000;
+  padding: 10px;
+}
+
+.footer a {
+  color: #fff;
+}
